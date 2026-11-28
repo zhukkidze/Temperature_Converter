@@ -6,7 +6,7 @@ console.log('Kelvin temperature is ' + kelvin + ' degrees.');
 
 // Celsius temperature scale Kelvin subtruct 273 equals to Celsius temperature.
 
-const celsius = (kelvin) - 273;
+const celsius = kelvin - 273;
 
 console.log("In Celsius it's " + celsius + ' degrees');
 
@@ -14,13 +14,11 @@ console.log("In Celsius it's " + celsius + ' degrees');
 
 let fahrenheit = celsius * (9/5) + 32;
 
-//Math.floor is round up function that rounds downwards.
+// Math.floor rounds downward.
 
 fahrenheit = Math.floor(fahrenheit);
 
 /* String interpolation is the process of inserting variable values or expression results into a string using placeholders.
-
-
 
 The temperature is <TEMPERATURE> degrees Fahrenheit.
 
@@ -28,11 +26,7 @@ The temperature is <TEMPERATURE> degrees Fahrenheit.
 
 console.log(`And the temperature is ${fahrenheit} degrees Fahrenheit.`);
 
-
-
-let newton;
-
-newton = celsius * (33/100);
+let newton = celsius * (33/100);
 
 newton = Math.floor(newton);
 
